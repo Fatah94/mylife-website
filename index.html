@@ -4,42 +4,37 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090909">
-  <meta name="description" content="MYLIFE ialah aplikasi percuma untuk mengurus komitmen bulanan. Download untuk Android dan aktifkan akses penuh dengan bayaran sekali RM9.90.">
-  <title>MYLIFE — Monthly Commitment App</title>
-  <link rel="icon" href="assets/mylife-logo.jpg">
+  <meta name="description" content="EZKILAT menyediakan aplikasi Android praktikal untuk kehidupan harian. Terokai aplikasi berbayar dan percuma, tersedia sekarang atau akan datang.">
+  <title>EZKILAT — Android Apps</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="MYLIFE home">
-      <img src="assets/mylife-logo.jpg" alt="MYLIFE logo" onerror="this.style.display='none'">
-      <span>MYLIFE<span class="brand-dot">.</span></span>
-    </a>
+    <a class="brand ezkilat-brand" href="#home" aria-label="EZKILAT home"><span>EZKILAT<span class="brand-dot">.</span></span></a>
     <nav class="desktop-nav">
-      <a href="#features" data-i18n="navFeatures">Ciri-ciri</a>
-      <a href="#widgets" data-i18n="navWidgets">Widget</a>
-      <a href="#download" data-i18n="navDownload">Muat turun</a>
-      <a href="#activation" data-i18n="navActivation">Aktivasi penuh</a>
+      <a href="#apps" data-i18n="navFeatures">Apps</a>
+      <a href="#mylife" data-i18n="navWidgets">MYLIFE</a>
+      <a href="#download" data-i18n="navDownload">Download</a>
       <a href="#faq" data-i18n="navFaq">FAQ</a>
     </nav>
     <div class="header-actions">
       <button class="lang-toggle" id="themeToggle" type="button" aria-label="Switch dark or light mode">☀ Light</button>
       <button class="lang-toggle" id="langToggle" type="button" aria-label="Change language">EN</button>
-      <a class="button button-small button-outline" href="#download" data-i18n="navGetApp">Dapatkan App</a>
+      <a class="button button-small button-outline" href="#apps" data-i18n="navGetApp">Browse Apps</a>
     </div>
   </header>
 
   <main>
     <section class="hero section-wrap" id="home">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span><span data-i18n="heroEyebrow">APLIKASI ANDROID • PERCUMA UNTUK DIGUNAKAN</span></div>
-        <h1 data-i18n="heroTitle">Semua komitmen bulanan, <em>dalam satu tempat.</em></h1>
-        <p class="hero-description" data-i18n="heroDesc">Susun komitmen, pantau bayaran dan semak apa yang sudah atau belum dibayar dengan MYLIFE.</p>
+        <div class="eyebrow"><span class="pulse"></span><span data-i18n="heroEyebrow">EZKILAT • ANDROID APPS</span></div>
+        <h1 data-i18n="heroTitle">Apps untuk kehidupan harian, <em>lebih mudah.</em></h1>
+        <p class="hero-description" data-i18n="heroDesc">Terokai aplikasi Android praktikal daripada EZKILAT — aplikasi yang tersedia sekarang dan akan datang.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#download"><span data-i18n="heroDownload">Download MYLIFE FREE</span><span aria-hidden="true">↗</span></a>
-          <a class="button button-ghost" href="#activation" data-i18n="heroActivation">Lihat Full Activation</a>
+          <a class="button button-primary" href="#apps"><span data-i18n="heroDownload">Explore Apps</span><span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost" href="#mylife" data-i18n="heroActivation">Featured App: MYLIFE</a>
         </div>
-        <div class="hero-note"><span class="check">✓</span><span data-i18n="heroNote">Tiada trial. Tiada langganan untuk versi percuma.</span></div>
+        <div class="hero-note"><span class="check">✓</span><span data-i18n="heroNote">Practical apps • Paid and free options</span></div>
       </div>
       <div class="hero-visual real-app-visual">
         <div class="glow"></div>
@@ -51,7 +46,26 @@
       </div>
     </section>
 
-    <section class="trust-strip">
+  
+    <section class="section-wrap section app-catalog" id="apps">
+      <div class="section-heading">
+        <div class="eyebrow" data-i18n="catalogEyebrow">EZKILAT APP STORE</div>
+        <h2 data-i18n="catalogTitle">Explore our <em>apps.</em></h2>
+        <p data-i18n="catalogDesc">A growing collection of useful Android apps from EZKILAT.</p>
+      </div>
+      <div class="app-catalog-grid">
+        <article class="app-card available"><div class="app-card-top"><span class="app-mark">ML</span><span class="app-status" data-i18n="statusAvailable">Available Now</span></div><h3>MYLIFE</h3><p data-i18n="appMylifeDesc">Monthly commitment and payment tracker.</p><div class="app-card-meta"><span class="app-type paid" data-i18n="labelPaid">Paid App</span><a href="#download" class="app-card-link" data-i18n="appDownload">Download APK ↗</a></div></article>
+        <article class="app-card available"><div class="app-card-top"><span class="app-mark">MC</span><span class="app-status" data-i18n="statusAvailable">Available Now</span></div><h3>MYCOMMITMENT</h3><p data-i18n="appCommitmentDesc">Manage commitments and payment reminders.</p><div class="app-card-meta"><span class="app-type paid" data-i18n="labelPaid">Paid App</span><span class="app-card-note" data-i18n="availableLabel">Available</span></div></article>
+        <article class="app-card available"><div class="app-card-top"><span class="app-mark">MB</span><span class="app-status" data-i18n="statusAvailable">Available Now</span></div><h3>MYBATTERY</h3><p data-i18n="appBatteryDesc">Charging alarm and battery helper.</p><div class="app-card-meta"><span class="app-type free" data-i18n="labelFree">Free App</span><span class="app-card-note" data-i18n="availableLabel">Available</span></div></article>
+        <article class="app-card coming"><div class="app-card-top"><span class="app-mark">MB</span><span class="app-status" data-i18n="statusComing">Coming Soon</span></div><h3>MYBUSINESS</h3><p data-i18n="appBusinessDesc">Business tools for everyday operations.</p><div class="app-card-meta"><span class="app-type paid" data-i18n="labelPaid">Paid App</span></div></article>
+        <article class="app-card coming"><div class="app-card-top"><span class="app-mark">MC</span><span class="app-status" data-i18n="statusComing">Coming Soon</span></div><h3>MYCAR</h3><p data-i18n="appCarDesc">Simple tools for managing your vehicle.</p><div class="app-card-meta"><span class="app-type free" data-i18n="labelFree">Free App</span></div></article>
+        <article class="app-card coming"><div class="app-card-top"><span class="app-mark">MS</span><span class="app-status" data-i18n="statusComing">Coming Soon</span></div><h3>MYSTOCK</h3><p data-i18n="appStockDesc">Stock and inventory tracking app.</p><div class="app-card-meta"><span class="app-type paid" data-i18n="labelPaid">Paid App</span></div></article>
+        <article class="app-card coming"><div class="app-card-top"><span class="app-mark">MR</span><span class="app-status" data-i18n="statusComing">Coming Soon</span></div><h3>MYRECEIPT</h3><p data-i18n="appReceiptDesc">Keep your receipts organized digitally.</p><div class="app-card-meta"><span class="app-type free" data-i18n="labelFree">Free App</span></div></article>
+      </div>
+      <p class="catalog-footnote" data-i18n="catalogFootnote">More free apps will be added to the EZKILAT app collection.</p>
+    </section>
+
+    <section class="trust-strip" id="mylife">
       <div><strong>RM0</strong><span data-i18n="trustFree">Untuk mula menggunakan</span></div>
       <div><strong>Android</strong><span data-i18n="trustAndroid">Aplikasi Android</span></div>
       <div><strong>RM9.90</strong><span data-i18n="trustUnlock">Aktivasi penuh sekali bayar</span></div>
@@ -59,7 +73,7 @@
 
     <section class="section-wrap section" id="features">
       <div class="section-heading">
-        <div class="eyebrow" data-i18n="featuresEyebrow">DIREKA UNTUK KEHIDUPAN HARIAN</div>
+        <div class="eyebrow" data-i18n="featuresEyebrow">MYLIFE • APP DETAILS</div>
         <h2 data-i18n="featuresTitle">Urus komitmen dengan <em>lebih teratur.</em></h2>
         <p data-i18n="featuresDesc">Satu tempat untuk membantu anda melihat dan mengurus bayaran bulanan.</p>
       </div>
@@ -204,14 +218,14 @@
 
   <footer class="site-footer">
     <div class="section-wrap footer-inner">
-      <a class="brand" href="#home"><img src="assets/mylife-logo.jpg" alt="" onerror="this.style.display='none'"><span>MYLIFE<span class="brand-dot">.</span></span></a>
-      <p data-i18n="footerText">Aplikasi untuk membantu mengurus komitmen bulanan.</p>
-      <a href="https://wa.me/601111505560" target="_blank" rel="noopener">WhatsApp: 601111505560</a>
-      <small>© <span id="year"></span> MYLIFE. <span data-i18n="rights">Hak cipta terpelihara.</span></small>
+      <a class="brand ezkilat-brand" href="#home"><span>EZKILAT<span class="brand-dot">.</span></span></a>
+      <p data-i18n="footerText">Practical Android apps by EZKILAT.</p>
+      <a id="contact" href="mailto:ezkilathq@gmail.com">ezkilathq@gmail.com</a>
+      <small>© <span id="year"></span> EZKILAT. <span data-i18n="rights">Hak cipta terpelihara.</span></small>
     </div>
   </footer>
 
-  <a class="floating-whatsapp" href="https://wa.me/601111505560?text=Hi%20MYLIFE%2C%20saya%20perlukan%20bantuan." target="_blank" rel="noopener" aria-label="WhatsApp MYLIFE">☏</a>
+  <a class="floating-whatsapp" href="mailto:ezkilathq@gmail.com" aria-label="Email EZKILAT">✉</a>
   <script src="script.js"></script>
 </body>
 </html>
